@@ -871,9 +871,10 @@ class TimelessTemplate extends BaseTemplate {
 			];
 		}
 
-		// Mobile toggles
+		// Mobile toggles (only an icon is shown, so give them a tooltip)
 		$pileOfTools['more'] = [
 			'text' => $this->getMsg( 'timeless-more' )->text(),
+			'itemtitle' => $this->getMsg( 'timeless-more' )->text(),
 			'id' => 'ca-more',
 			'class' => 'dropdown-toggle'
 		];
@@ -882,6 +883,7 @@ class TimelessTemplate extends BaseTemplate {
 			|| $this->otherProjects !== null ) {
 			$pileOfTools['languages'] = [
 				'text' => $this->getMsg( 'timeless-languages' )->escaped(),
+				'itemtitle' => $this->getMsg( 'timeless-languages' )->text(),
 				'id' => 'ca-languages',
 				'class' => 'dropdown-toggle'
 			];
