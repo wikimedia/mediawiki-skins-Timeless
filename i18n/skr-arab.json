@@ -1,10 +1,30 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"timeless-desc": "Brandon Harris دے ونٹر پروٹوٹائپ تے مبنی ہک لازوال سکن، تے Wikimedia Foundation دے مختلف انداز",
+	"timeless-anonymous": "گمنام",
+	"timeless-loggedinas": "'''$1''' دے طور تے لاگ ان",
+	"timeless-notloggedin": "لاگ ان کائنی",
+	"timeless-userpage": "{{GENDER:$1|ورتݨ آلا}} صفحہ",
+	"timeless-talkpage": "{{GENDER:$1|ورتݨ آلا}} ڳالھ مہاڑ",
+	"timeless-pagelog": "صفحہ لاگز",
+	"timeless-more": "ٻیا",
+	"timeless-sitetools": "وکی اوزار",
+	"timeless-pageactions": "صفحہ اوزار",
+	"timeless-userpagetools": "ورتݨ آلا صفحہ اوزار",
+	"timeless-action-addsection": "نواں موضوع",
 	"timeless-view-view": "پڑھو",
 	"timeless-pagemisc": "ٻیا",
-	"timeless-namespaces": "ناں جاہیں"
+	"timeless-namespaces": "ناں جاہیں",
+	"timeless-pagetools": "صفحہ کارروائیاں",
+	"timeless-languages": "ٻولیاں",
+	"timeless-projects": "ٻئے منصوبے",
+	"timeless.css": "/* اتھاں آلی ساری CSS Timeless سکن دے ورتن آلیاں کیتے لوڈ تھیسی */",
+	"timeless.js": "/* اتھاں آلی ساری جاوا اسکرپٹ Timeless سکن دے ورتن آلیاں کیتے لوڈ تھیسی */",
+	"timeless-view-history": "تریخ",
+	"timeless-action-undelete": "بحال کرو {{PLURAL:$1|ہک ترمیم|$1 ترمیماں}}"
 }
